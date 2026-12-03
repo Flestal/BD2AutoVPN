@@ -1,0 +1,17 @@
+# Build outputs
+bin/
+obj/
+
+# User / IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# Secrets / local VPN configs (never commit!)
+*.cfg
+*.conf
+*.ovpn
+*.log
+wireproxy.exe
